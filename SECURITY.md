@@ -15,7 +15,7 @@ Report privately by one of these channels:
 
 1. **GitHub Security Advisory** — use the **Security** tab → *Report a
    vulnerability* on this repository (private to maintainers).
-2. **Email** — `security@vexor.local`.
+2. **Email** — `vexormon@sayonara.se`.
 
 Include the commit / URL, a description of the issue and impact, and
 reproduction steps or a PoC if possible.
